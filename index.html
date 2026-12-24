@@ -1,7 +1,7 @@
 <!doctype html><html lang="ru"><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1,user-scalable=no,viewport-fit=cover"><title>Контур 09 · Нейросеть</title>
 <style>
 *{box-sizing:border-box;touch-action:none;user-select:none}body{margin:0;background:#090e1b;color:white;font:15px system-ui;overflow:hidden}canvas,#menu{position:fixed;inset:0;width:100%;height:100%}#menu{display:grid;place-items:center;background:linear-gradient(90deg,#050815bb,#07091955);overflow:auto;touch-action:pan-y}article{width:min(390px,92vw);padding:24px;background:#0b1122ed;border:1px solid #53627a;border-radius:20px;box-shadow:0 12px 60px #0006}h1{font-size:clamp(28px,5vh,42px);letter-spacing:-1px;margin:9px 0;font-style:italic}small{color:#65f9ee;letter-spacing:3px;font-weight:800}p,span{color:#c3cee2;line-height:1.55}button{cursor:pointer;background:#65f9ee;color:#081422;padding:14px;border:none;border-radius:10px;font:800 16px system-ui;width:100%;margin-top:8px}button.option{background:#19243a;color:white;text-align:left;border-left:4px solid #62f7e7}button:hover{filter:brightness(1.3)}span{display:block;font-size:13px;font-weight:500}#pause{position:fixed;right:14px;top:10px;width:42px;padding:10px;background:#0a1021dd;color:white;margin:0}@media(max-height:500px){article{padding:10px}button{padding:7px}p{margin:6px 0}}
-article,article *{touch-action:pan-y}.option{min-height:80px;padding:10px;font-size:15px;line-height:1.3}.option i{float:left;display:block;width:60px;height:60px;background-image:url(icons.jpg);background-size:400% 300%;border-radius:8px;margin-right:12px}.option span{overflow:hidden;margin-top:3px;font-size:12px}article{padding:18px}#menu{align-items:safe center}select{display:block;width:100%;margin:7px 0 15px;border:1px solid #536781;border-radius:10px;padding:12px;background:#17283f;color:#89ffdf;font:700 16px system-ui;touch-action:auto}label{color:#c3cee2;font-size:13px}@keyframes poses{from{background-position-x:0%}to{background-position-x:120%}}div.option{border-top:1px solid #293653}article>button+button:not(.option){background:#223047;color:#8effed}#tree11{background:radial-gradient(ellipse at 50% 45%,#122545,#080e1e 76%);width:min(100vw,880px);height:100dvh;padding:10px;display:flex;flex-direction:column;gap:6px;touch-action:pan-y}#tree11 *{touch-action:pan-y}#tree11 button{font-size:13px;border-radius:8px;margin:0;padding:9px 5px}#tree11 button:disabled{opacity:.55}.top11,.tabs11{display:flex;gap:4px;align-items:center;text-align:center}.top11 button,.tabs11 button{background:#1b2b47;color:#def5ff;flex:1}.top11 button.lit{background:#73ffe5;color:#091627}.bar11{text-align:center;color:#76ffe1;font-weight:bold;font-size:13px}.tabs11{display:grid;grid-template-columns:repeat(3,1fr)}#tree11 #map11,#tree11 svg,#tree11 svg *{touch-action:pan-x pan-y}#map11{min-height:145px;flex:1;overflow:auto;overscroll-behavior:contain;border:1px solid #273952;border-radius:12px;scrollbar-width:thin}#map11 svg{display:block;margin:auto}.desc11{padding:10px;background:#111f39;border-radius:12px}.desc11 span{margin:4px 0 8px;min-height:40px}details{margin:8px 0}summary{cursor:pointer;color:#76ffed;padding:6px}#menu article button:disabled{opacity:.5}input[type=range],input[type=file]{display:block;width:100%;margin:12px 0 22px;accent-color:#65f9ee;touch-action:none}#note12{overflow-wrap:anywhere;color:#65f9ee}#net14{display:flex;flex-direction:column;gap:6px}.nav14{display:flex;align-items:center;gap:4px}.nav14 button{flex:1;width:auto;font-size:11px;padding:9px 2px;margin:0;min-height:34px}.nav14 b{padding:0 6px}#net14 span{font-size:12px;color:#aec4de}#net14 svg g{cursor:pointer}#music15{position:fixed;right:14px;top:59px;font-size:13px;margin:0;width:auto;min-width:42px;padding:7px;background:#071528ec;color:#69f8e5}#listen15{background:#182f44;color:#72f5ea;font-size:14px;padding:9px}</style><canvas id=c></canvas><button id=pause>Ⅱ</button><button hidden id="music15">♪</button><div id=menu><article><small>КОНТУР 09</small><p>Загружаем квартал…</p><noscript>Открой ссылку на игру в браузере с JavaScript.</noscript></article></div>
+article,article *{touch-action:pan-y}.option{min-height:80px;padding:10px;font-size:15px;line-height:1.3}.option i{float:left;display:block;width:60px;height:60px;background-image:url(icons.jpg);background-size:400% 300%;border-radius:8px;margin-right:12px}.option span{overflow:hidden;margin-top:3px;font-size:12px}article{padding:18px}#menu{align-items:safe center}select{display:block;width:100%;margin:7px 0 15px;border:1px solid #536781;border-radius:10px;padding:12px;background:#17283f;color:#89ffdf;font:700 16px system-ui;touch-action:auto}label{color:#c3cee2;font-size:13px}@keyframes poses{from{background-position-x:0%}to{background-position-x:120%}}div.option{border-top:1px solid #293653}article>button+button:not(.option){background:#223047;color:#8effed}#tree11{background:radial-gradient(ellipse at 50% 45%,#122545,#080e1e 76%);width:min(100vw,880px);height:100dvh;padding:10px;display:flex;flex-direction:column;gap:6px;touch-action:pan-y}#tree11 *{touch-action:pan-y}#tree11 button{font-size:13px;border-radius:8px;margin:0;padding:9px 5px}#tree11 button:disabled{opacity:.55}.top11,.tabs11{display:flex;gap:4px;align-items:center;text-align:center}.top11 button,.tabs11 button{background:#1b2b47;color:#def5ff;flex:1}.top11 button.lit{background:#73ffe5;color:#091627}.bar11{text-align:center;color:#76ffe1;font-weight:bold;font-size:13px}.tabs11{display:grid;grid-template-columns:repeat(3,1fr)}#tree11 #map11,#tree11 svg,#tree11 svg *{touch-action:pan-x pan-y}#map11{min-height:145px;flex:1;overflow:auto;overscroll-behavior:contain;border:1px solid #273952;border-radius:12px;scrollbar-width:thin}#map11 svg{display:block;margin:auto}.desc11{padding:10px;background:#111f39;border-radius:12px}.desc11 span{margin:4px 0 8px;min-height:40px}details{margin:8px 0}summary{cursor:pointer;color:#76ffed;padding:6px}#menu article button:disabled{opacity:.5}input[type=range],input[type=file]{display:block;width:100%;margin:12px 0 22px;accent-color:#65f9ee;touch-action:none}#note12{overflow-wrap:anywhere;color:#65f9ee}#net14{display:flex;flex-direction:column;gap:6px}.nav14{display:flex;align-items:center;gap:4px}.nav14 button{flex:1;width:auto;font-size:11px;padding:9px 2px;margin:0;min-height:34px}.nav14 b{padding:0 6px}#net14 span{font-size:12px;color:#aec4de}#net14 svg g{cursor:pointer}#music15{position:fixed;right:14px;top:59px;font-size:13px;margin:0;width:auto;min-width:42px;padding:7px;background:#071528ec;color:#69f8e5}#listen15{background:#182f44;color:#72f5ea;font-size:14px;padding:9px}article{background:linear-gradient(145deg,#132340f7,#0a1021fc 55%,#1e1634fa);border:1px solid #47708f;box-shadow:0 12px 60px #01061388,inset 0 2px #56e1df55}article h1{font-size:clamp(23px,6.6vw,32px);line-height:1.13;overflow-wrap:anywhere}article button{min-height:44px}article small{color:#65fbea;letter-spacing:1px}.row19{font-size:13px;border-left:2px solid #47dbde;margin:5px 0;padding:9px;background:#22304e88}.seal19{text-align:center;font-size:64px;text-shadow:0 0 24px currentColor}.reels19{display:flex;gap:8px;overflow:hidden}.reels19 b{flex:1;background:linear-gradient(#1b1743,#553071,#171638);color:#ffc86b;text-align:center;padding:15px;font-size:32px;border-radius:10px;border:1px solid #ae82fb}.spin19 b{animation:roll19 .55s ease-out}.spin19 b:nth-child(2){animation-duration:.78s}.spin19 b:last-child{animation-duration:1s}.spin19+.result19{animation:reveal19 1.1s}.result19{color:#ffdc91;min-height:38px}@keyframes roll19{0%{transform:translateY(-110%)}33%{transform:translateY(90%);filter:blur(5px)}65%{transform:translateY(-75%)}88%{transform:translateY(12%)}100%{transform:none}}@keyframes reveal19{0%,88%{opacity:0}100%{opacity:1}}</style><canvas id=c></canvas><button id=pause>Ⅱ</button><button hidden id="music15">♪</button><div id=menu><article><small>КОНТУР 09</small><p>Загружаем квартал…</p><noscript>Открой ссылку на игру в браузере с JavaScript.</noscript></article></div>
 <script>
 const c=document.getElementById('c'),menu=document.getElementById('menu'),pause=document.getElementById('pause');const g=c.getContext('2d'),bg=new Image,units=new Image,pi=Math.PI,T=2*pi,S=1600,cyan='#62fff4',pink='#ff528c',gold='#ffd263'
 
@@ -195,7 +195,7 @@ function panel(title,body,options){if(mode!=='sound')preview13=false;if(player12
  for(let [label,action,detail] of options){let b=document.createElement('button');b.innerHTML=label;if(detail){b.className='option';b.innerHTML+='<span>'+detail+'</span>'}b.onclick=action;menu.firstChild.append(b)}
 }
 function play(){menu.scrollTop=0;mode='play';menu.style.display='none';preview13=false;wake15();failed13=-1;mix12();if(settings12.music){if(!music12||raw15)native15(goal13());else score13()}}
-function toggle(){if(mode==='play'){mode='pause';panel('Арсенал',inventory()+'<p>Двигайся пальцем, мышью, стрелками или WASD. Оружие стреляет само.</p>',[['Продолжить',play],['Звук и музыка',()=>soundPanel12(()=>{mode='play';toggle()})],...(lab<0?[['Выйти с кредитами',()=>end(false,true),'Завершить забег и получить заработанные кредиты']]:[['Сменить навык',rangeMenu],['Арена боссов',arena16],['В меню',startPanel]])])}else if(mode==='pause')play()}
+function toggle(){if(mode==='play'){mode='pause';panel('Арсенал',inventory()+(lab<0?info19():'')+'<p>Двигайся пальцем, мышью, стрелками или WASD. Оружие стреляет само.</p>',[['Продолжить',play],['Звук и музыка',()=>soundPanel12(()=>{mode='play';toggle()})],...(lab<0?[['Повысить угрозу',threat19],['Выйти с кредитами',()=>end(false,true),'Завершить забег и получить заработанные кредиты']]:[['Сменить навык',rangeMenu],['Арена боссов',arena16],['В меню',startPanel]])])}else if(mode==='pause')play()}
 pause.onclick=toggle;onblur=()=>{if(mode==='play')toggle();else if(preview13){preview13=false;mix12();player12?.pause();let b=menu.querySelector('button');if(b)b.textContent='Прослушать'}}
 onkeydown=e=>{keys[e.code]=1;if(!e.repeat&&e.code==='Escape')toggle()};onkeyup=e=>delete keys[e.code]
 c.onpointerdown=e=>{if(mode==='play'){c.setPointerCapture(e.pointerId);stick={id:e.pointerId,x:e.clientX,y:e.clientY,a:0,b:0}}}
@@ -203,7 +203,7 @@ c.onpointermove=e=>{if(stick?.id===e.pointerId){stick.a=e.clientX-stick.x;stick.
 c.onlostpointercapture=c.onpointerup=c.onpointercancel=e=>{if(stick?.id===e.pointerId)stick=null}
 function reset(){lab=-1;
  p={x:7200,y:4000,aim:0,slash:0,guard:0,boost:0,sk:{0:1},timer:Array(32).fill(0),r:17,h:110,max:110,xp:0,need:5,l:1,damage:16,rate:.44,shots:1,blades:0,pulse:0,mag:145,cd:0,pc:0,inv:0,face:1,step:0}
- init11();spells=[];local=-1;spawnNo=0;en=[];loot=[];fx=[];bul=[];tm=kills=next=0;boss=null;hazards=[];firetime=-1;nav=0;play()
+ init11();fresh19();spells=[];local=-1;spawnNo=0;en=[];loot=[];fx=[];bul=[];tm=kills=next=0;boss=null;hazards=[];firetime=-1;nav=0;play()
 }
 const clamp=(x,a,b)=>Math.max(a,Math.min(b,x)),dist=(a,b)=>Math.hypot(a.x-b.x,a.y-b.y),angle=(a,b)=>Math.atan2(b.y-a.y,b.x-a.x)
 const sheet=new Image(),bots=new Image(),ammo=new Image(),icons=new Image(),tiles=new Image(),props=new Image()
@@ -274,7 +274,7 @@ function free(x,y,r){
 
 let entry=23
 function enter(n){
- entry=n;reset();keys={};stick=null
+ entry=n;reset();begin19();keys={};stick=null
  p.x=n%10*S+800;p.y=Math.floor(n/10)*S+707
  if(sector(n)===1){p.x=n%10*S+400;p.y=Math.floor(n/10)*S+650}
  if(sector(n)===4||sector(n)===6){p.x=n%10*S+440;p.y=Math.floor(n/10)*S+916}
@@ -285,13 +285,13 @@ function enter(n){
 let lab=-1
 function rangeMenu(){
  mode='lab'
- let options=mods.map(([n,d],i)=>[symbol(i)+n,()=>{enter(entry||23);lab=i;p.mag=145;p.max=110;p.sk={[i]:1};p.h=70;next=0},d])
+ let options=mods.map(([n,d],i)=>[symbol(i)+n,()=>{enter(entry||23);lab=i;fresh19();p.mag=145;p.max=110;p.sk={[i]:1};p.h=70;next=0},d])
  panel('Полигон','<p>Выбери один навык. Здесь нельзя погибнуть. Для смены навыка нажми паузу.</p>',[['В меню',startPanel],...options])
  menu.scrollTop=0
 }
 function startPanel(){preview13=false;mode='start';lab=-1;menu.scrollTop=0
  let options=[23,24,14,34,22,13,33,12,32,25].map(n=>'<option value="'+n+'">'+zones[n][2]+'</option>').join('')
- panel('КОНТУР <b style="color:#62fff4">09</b>', '<button id="listen15">♪  Включить музыку</button><p>Поднимайся по светящимся лестницам и переходи каналы по мостам. Веди героя пальцем или WASD. Пять этажей по четыре волны. Первая высадка — Трущобы. Волна длится 45 секунд. На первых двух волнах — двойной опыт и усиленный магнит. Мини-боссы на 5-й и 15-й, мегабоссы на 10-й и 20-й. Победи Матриарха, чтобы открыть бесконечный режим.</p><small>V18　◆ '+wallet()+' ₡　/　СБОРКА '+(data.slot+1)+'</small><label>Оператор<select id="hero14">'+heroes.map(([n,i,d],j)=>'<option value="'+j+'" '+(data.hero===j?'selected':'')+'>'+n+' · '+d+'</option>').join('')+'</select></label><p style="margin:4px"></p><label>Место высадки<select id="entry">'+options+'</select></label>',[['Начать забег',()=>{data.hero=+document.getElementById('hero14').value;save11();enter(+document.getElementById('entry').value)}],['Нейросеть · древо навыков',tree11],['Звук и музыка',()=>soundPanel12(startPanel)],['Бестиарий и навыки',codex],['Арена · 11 боссов',()=>{entry=+document.getElementById('entry').value;arena16()}],['Полигон · 32 навыка',()=>{entry=Number(document.getElementById('entry').value);rangeMenu()}]])
+ panel('КОНТУР <b style="color:#62fff4">09</b>', '<button id="listen15">♪  Включить музыку</button><p>Веди героя пальцем или WASD. Стрельба автоматическая. Подойди к сундуку, чтобы узнать цену. Собери пару навыков для связки. В паузе можно повысить угрозу.</p><small>V19　◆ '+wallet()+' ₡　/　СБОРКА '+(data.slot+1)+'</small><label>Оператор<select id="hero14">'+heroes.map(([n,i,d],j)=>'<option value="'+j+'" '+(data.hero===j?'selected':'')+'>'+n+' · '+d+'</option>').join('')+'</select></label><p style="margin:4px"></p><label>Место высадки<select id="entry">'+options+'</select></label>',[['Начать забег',()=>{data.hero=+document.getElementById('hero14').value;save11();enter(+document.getElementById('entry').value)}],['Архив · импланты и связки',()=>archive19()],['Нейросеть · древо навыков',tree11],['Звук и музыка',()=>soundPanel12(startPanel)],['Бестиарий и навыки',codex],['Арена · 11 боссов',()=>{entry=+document.getElementById('entry').value;arena16()}],['Полигон · 32 навыка',()=>{entry=Number(document.getElementById('entry').value);rangeMenu()}]])
  document.getElementById('listen15').onclick=()=>{preview13=!preview13;if(preview13)start15();else{mix12();player12?.pause()}}
 }
 
@@ -700,18 +700,18 @@ function tree11(){preview13=false;
  el('free14').onclick=()=>{a.free=!a.free;if(![0,1,2,3].every(valid14)){a.free=true;return warn('Для ярусов верни узлы без основы или выбери другую сборку.')}save11();tree11()}
  el('clear14').onclick=e=>{e.target.textContent='Точно?';e.target.onclick=()=>{a.v.fill(0);a.key=-1;save11();tree11()}}
 }
-const T14=i=>lab>=0?0:run.v[i],C=i=>run.chips[i]||0,limit11=()=>6,evolved=i=>!!run.evos[i],rad14=()=>1+.55*buff16(5)+.05*T14(13)+.10*C(5),duration14=()=>1+.08*T14(14)+.12*C(6),velocity14=()=>1+.06*T14(7)+.10*C(2),extraShot=i=>+(T14(10)===2||T14(10)===1&&i===run.first)
+const T14=i=>lab>=0?0:run.v[i],C=i=>run.chips[i]||0,limit11=()=>6,evolved=i=>!!run.evos[i],rad14=()=>mult19(3)*(1+.55*buff16(5)+.05*T14(13)+.10*C(5)),duration14=()=>1+.08*T14(14)+.12*C(6),velocity14=()=>1+.06*T14(7)+.10*C(2),extraShot=i=>+(T14(10)===2||T14(10)===1&&i===run.first)
 function init11(){
  let a=build(),first=heroes[data.hero][1]
  run={until:45,started:0,prizes:[],gifts:{},first,v:a.v.map((x,i)=>i%6===5&&!a.free&&i!==a.key?0:x),chips:{},evos:{},boxes:[],stage:-1,wave:0,allies:[],tot:Array(33).fill(0),elite:0,bosses:0,crit:0,streak:0,bonus:0,ice:30,bot:0,rev:0}
  p.sk={[first]:1};run.roll=T14(22)
  p.h=p.max=Math.round(110*(1+.08*T14(0)+.2*(data.hero===1)-.2*T14(17)))
 }
-function heal14(h){p.h=Math.min(p.max,p.h+h*(T14(5)&&p.h<p.max*.3?.5:1))}
+function heal14(h){p.h=Math.min(p.max,p.h+h*mult19(4)*(T14(5)&&p.h<p.max*.3?.5:1))}
 function speed11(dt){
  if(lab>=0)return 1
- heal14(dt*(.06*p.max*buff16(4)+.2*T14(2)+.5*C(0)));p.mag=145*(buff16(6)?3:1)*(1+.15*T14(19))
- return 1+.45*buff16(3)+.05*T14(3)
+ heal14(dt*(.06*p.max*buff16(4)+.2*T14(2)+.5*C(0)));p.mag=145*mult19(6)*(buff16(6)?3:1)*(1+.15*T14(19))
+ return mult19(2)*(1+.45*buff16(3)+.05*T14(3))
 }
 const tones=['#65ddff','#89f69c','#ff7184','#ffae60','#c69bff','#ffdb71']
 const names14=['Боец','Бастион','Ловчий','Подрывник','Медик','Призыватель']
@@ -728,7 +728,8 @@ function spawn14(q,role,from=null){
  if(role>=4&&role<6&&dist(a,p)<320){en.pop();return}
  a.role=role;a.cd=role===6?.12:role===5?.16:role===4?.65:.4;a.r=[18,26,15,18,18,20,21][role]
  a.h=a.max=Math.round([16,90,19,25,60,140,species[q][6]*1.75][role]*health14()*(from?.65:1))
- a.speed=[84,53,161,116,109,98,species[q][5]][role]*(1+.015*q)*(role===0?Math.min(1,.72+.045*(wave17()-1)):1)
+ if(lab<0){let t=run.r.tier;a.max=a.h*=1+.13*t+(t>=2&&role===6?.5:0)}
+ a.speed=[84,53,161,116,109,98,species[q][5]][role]*(lab<0&&run.r.tier>=4?1.25:1)*(1+.015*q)*(role===0?Math.min(1,.72+.045*(wave17()-1)):1)
  return a
 }
 function step14(a,dt,d,u){
@@ -994,7 +995,7 @@ function reward16(){
  mode='reward'
  panel(lords16[id]+' повержен','<p>Выбери усиление на 30 секунд боя. Пока выбираешь, время стоит.</p>',[a,(a+3)%10,(a+7)%10].map(i=>[gifts16[i][0],()=>{
  run.gifts[i]=Math.max(tm,run.gifts[i]||0)+30
- if(run.prizes.length)reward16();else if(run.final&&!boss)win11();else play()
+ if(lab<0)genes19(id);else play()
  },gifts16[i][1]]))
 }
 function boss16(a){
@@ -1023,7 +1024,7 @@ function arena16(){
  mode='arena';preview13=false
  panel('Арена боссов','<p>Тренировка без наград. Выбери класс противника.<select id="tier17"><option value="mini">Мини-босс · 5 приёмов</option><option value="mega">Мегабосс · 9 приёмов</option></select> Испытай хлыст, вихрь и резонанс. Для выхода нажми паузу.</p>',[['В меню',startPanel],...lords16.map((n,i)=>[n,()=>{
  let mega=document.getElementById('tier17').value==='mega'
- enter(entry);lab=32;next=Infinity;local=currentBiome()
+ enter(entry);lab=32;fresh19();p.sk={[heroes[data.hero][1]]:1};p.h=p.max=110;next=Infinity;local=currentBiome()
  p.sk={26:2,17:1,28:1};if(!leader17(mega?10:5,i,mega)){arena16();return}score13()
 
 
@@ -1128,7 +1129,7 @@ function leader17(n,king,mega){
 function stage11(biome){
  if(run.stage<0||tm>=run.until&&!boss&&!run.pending){
  let old=health14(),n=++run.stage+1
- if([5,9,13,17].includes(n)){lift18(n);biome=local}
+ if([5,9,13,17].includes(n)){lift18(n);run.r.objects=[];run.r.event=null;run.r.next=tm+6;biome=local}
  run.wave=run.stage;run.started=tm;run.until=tm+45;run.seq=0;next=tm
  let factor=health14()/old
  for(let a of en){a.max*=factor;a.h*=factor}
@@ -1143,7 +1144,7 @@ function stage11(biome){
  if(leader17(n,king,n%10===0))run.pending=false
  }
  if(tm<next)return
- next=tm+1/(.68+.135*(n-1))
+ next=tm+1/(ev19(3)?2:1)/(1+.2*run.r.tier)/(.68+.135*(n-1))
  if(en.length>=max14())return
  let role=run.pool[run.seq++%run.pool.length]
  if(role===4||role===5){
@@ -1226,12 +1227,12 @@ function strike17(a){
 
 function end(won,exit=false){
  if(run.paid)return
- run.paid=true;mode='end'
+ run.paid=true;check19();mode='end'
  record=Math.max(kills,record);try{localStorage.k09=record}catch{}
- let credits=Math.floor((kills*.2+tm*.32+run.bosses*38+run.elite*10+run.bonus)*(1+.08*T14(18)+.1*C(7)+.25*(data.hero===4)+((won||run.infinite)?.5:0)));data.credits+=credits;save11()
+ let credits=Math.floor(Math.max(0,bank19())*mult19(9)*(1+.08*T14(18)+.1*C(7)+.25*(data.hero===4)+((won||run.infinite)?.5:0)));data.credits+=credits;save11()
 
  let stats=run.tot.map((v,i)=>[i,v]).filter(q=>q[1]).sort((a,b)=>b[1]-a[1]).map(([i,v])=>'<span>'+(mods[i]?.[0]||'Импланты')+'　'+Math.round(v)+'</span>').join('')
- panel(exit?'Забег завершён':won?'Сектор очищен':'Связь потеряна','<p>'+Math.floor(tm)+' с · '+kills+' убийств · Боссы '+run.bosses+'<br>Макс. крит '+Math.round(run.crit)+' · Элита '+run.elite+'</p><b style="color:#75ffe1">Награда　+'+credits+' ₡</b><details><summary>Урон</summary>'+stats+'</details>',[['Древо навыков',tree11],['Повторить',()=>enter(entry)],['Меню',startPanel]])
+ panel(exit?'Забег завершён':won?'Сектор очищен':'Связь потеряна','<p>'+Math.floor(tm)+' с · '+kills+' убийств · Боссы '+run.bosses+'<br>Макс. крит '+Math.round(run.crit)+' · Элита '+run.elite+'</p><b style="color:#75ffe1">Награда　+'+credits+' ₡</b><p>'+run.r.log.slice(0,8).join(' · ')+'</p><details><summary>Урон</summary>'+stats+'</details>',[['Древо навыков',tree11],['Повторить',()=>enter(entry)],['Меню',startPanel]])
 }
 function win11(){
  mode='victory';run.final=false
@@ -1248,8 +1249,8 @@ function win11(){
 function hurt(a,d,color,i=32,secondary=false){
  if(a.h<=0)return
  if(a.friend>tm)return
- d*=(buff16(0)?1.65:1)*(buff16(9)&&(i>=11||i===6)?2:1);d*=1+.04*T14(6)+.1*(lab<0&&data.hero===2)+.5*(T14(5)&&p.h<p.max*.3)+T14(11)*Math.min(.6,Math.floor(run.streak/10)*.01)
- if(Math.random()<.5*buff16(8)+.03*T14(8)+.05*C(3)){d*=2+.15*T14(9);run.crit=Math.max(run.crit,d);color=gold}
+ if(lab<0)d*=mult19(0)*(1+.02*Math.min(5,Math.floor((book.master[i]||0)/100)));d*=(buff16(0)?1.65:1)*(buff16(9)&&(i>=11||i===6)?2:1);d*=1+.04*T14(6)+.1*(lab<0&&data.hero===2)+.5*(T14(5)&&p.h<p.max*.3)+T14(11)*Math.min(.6,Math.floor(run.streak/10)*.01)
+ if(Math.random()<.5*buff16(8)+.03*T14(8)+.05*C(3)+(lab<0?run.r.s[8]/100:0)){d*=2+.15*T14(9);run.crit=Math.max(run.crit,d);color=gold}
  if(i===13)a.slow=2*duration14()
  if(i===21&&evolved(21))run.bonus++
  if(a.h>d&&!a.elite&&a.t!==4&&Math.random()<.02*T14(15)){a.friend=tm+5;a.fire=0;a.wind=0}
@@ -1271,6 +1272,7 @@ function hurt(a,d,color,i=32,secondary=false){
  a.h-=d;a.hit=.1;effect(a,color,17,.18,Math.round(d))
  if(a.h<=0){
  kills++;run.streak++
+ if(lab<0){if(i<32)book.master[i]=(book.master[i]||0)+1;if(i<32&&book.master[i]===100)learn19('w'+i,'Старт · '+mods[i][0]);run.r.coins+=(a.cash||0)+(ev19(8)?2:0);if(a.relic)proc19('Реликт',a.relic,5,3)}
  if(a.elite){run.elite++;if(tm>=300)run.boxes.push({x:a.x,y:a.y})}
 
  cue12(a.t===4?"blast":"hurt",a.t===4?.84:.25,.92,.35,a);if(a.t===4){run.prizes.push(a.king??10);boom(a,180,1);run.bosses++;if(a.final)run.final=true}
@@ -1288,7 +1290,7 @@ function hurt(a,d,color,i=32,secondary=false){
 
 function damage(d){
  if(p.inv>0)return
- d=Math.max(1,Math.round(10*d*(buff16(1)?.45:1)*damage17()*(1-.05*Math.min(10,T14(1)+C(1))))/10)
+ d=Math.max(1,Math.round(10*d*(lab<0?1+.12*run.r.tier:1)*(buff16(1)?.45:1)*damage17()*(1-.05*Math.min(10,T14(1)+C(1))))/10)
  if(p.guard){cue12("ice",.6,1,.23);p.guard--;p.flash18=tm+.32;boom(p,63,1);p.inv=.42;effect(p,cyan,82,.35,'БЛОК');if(evolved(4))for(let v of en)if(dist(p,v)<280&&clear(p,v))hurt(v,d*3,cyan,4);return}
  run.streak=0
  cue12("hurt",.82,.74,.36);p.h-=d;p.inv=.52;effect(p,pink,39,.32,'−'+d)
@@ -1587,8 +1589,8 @@ function level(again=false){
  let i=cs.find(v=>!C(v)&&ids().some(k=>evo[k]?.[0]===v))??cs[Math.floor(Math.random()*cs.length)];cs.splice(cs.indexOf(i),1)
  opts.push(['◇ '+chips[i]+' · '+(C(i)+1)+'/5',()=>{run.chips[i]=C(i)+1;play()},chipDesc[i]])
  }else{
- let owned=pool.filter(i=>p.sk[i]),i=(j===0?owned[Math.floor(Math.random()*owned.length)]:null)??pool[Math.floor(Math.random()*pool.length)];pool.splice(pool.indexOf(i),1)
- opts.push([symbol(i)+mods[i][0]+' · '+((p.sk[i]||0)+1)+'/8',()=>{p.sk[i]=(p.sk[i]||0)+1;p.timer[i]=0;play()},mods[i][1]+(evo[i]?' · V + '+chips[evo[i][0]]+' → '+evo[i][1]:'')])
+ let owned=pool.filter(i=>p.sk[i]),i=(j===0?owned[Math.floor(Math.random()*owned.length)]:null)??(j===2&&Math.random()<.55?pick19(pool.filter(i=>!p.sk[i]&&pairs19.some(([a,b])=>i===a&&p.sk[b]||i===b&&p.sk[a]))):null)??pool[Math.floor(Math.random()*pool.length)];pool.splice(pool.indexOf(i),1)
+ opts.push([symbol(i)+mods[i][0]+' · '+((p.sk[i]||0)+1)+'/8',()=>{p.sk[i]=(p.sk[i]||0)+1;p.timer[i]=0;play()},mods[i][1]+pairs19.filter(([a,b])=>!p.sk[i]&&(i===a&&p.sk[b]||i===b&&p.sk[a])).map(v=>' · ◆ '+v[3]).join('')+(evo[i]?' · V + '+chips[evo[i][0]]+' → '+evo[i][1]:'')])
  }}
  if(!opts.length)opts.push(['+100 ₡',()=>{run.bonus+=100;play()}])
  if(run.roll)opts.push(['Перебросить · '+run.roll,()=>{run.roll--;level(true)}])
@@ -1621,7 +1623,7 @@ function combat(dt,list){
  p.swing.add(e);hurt(e,24+18*p.sk[1],cyan,1);boom(e,35,1)}
  }
  for(let i of ids()){
- let l=p.sk[i],col=mods[i][3],a=list.find(e=>e.h>0),d=a?dist(a,p):Infinity
+ let l=ev19(6)&&i===run.first?8:p.sk[i],col=mods[i][3],a=list.find(e=>e.h>0),d=a?dist(a,p):Infinity
  if(i===2){p.blades=Math.min(evolved(2)?9:6,l+1);continue}
  if((p.timer[i]-=dt)>0)continue
  let cd=1
@@ -1648,7 +1650,7 @@ function combat(dt,list){
  else if(i===10){if(d>260)continue;for(let j=0;j<16;j++)shot(p,a,T*j/16,false,12+9*l,col);cd=2}
  else if(i===11){if(evolved(11))a=list.find(e=>e.h>0&&(e.elite||e.t===4))||a;let b=drone();if(!free(b.x,b.y,1)||!clear(b,a))continue;gunAngle=angle(b,a);firetime=tm;shot(b,a,0,false,7+7*l,col);for(let j=1;j<=extraShot(i)+(evolved(i)?2:0);j++)shot(drone(j),a,0,false,7+7*l,col);cd=.56}
  if([7,8,10].includes(i)&&extraShot(i))shot(p,a,.09,false,bul.at(-1).d,col,i===7,i)
- if(i<12)fire12(i);p.timer[i]=cd/(buff16(2)?1.8:1)*([6,11,15,17,19,22,23,25,27,28,30,31].includes(i)?.72:1)*Math.max(.6,1-.02*T14(12)-.06*C(4)-.08*(lab<0&&data.hero===3))/Math.min(2,1+(l-1)*.12)
+ if(i<12)fire12(i);p.timer[i]=cd/mult19(1)/(buff16(2)?1.8:1)*([6,11,15,17,19,22,23,25,27,28,30,31].includes(i)?.72:1)*Math.max(.6,1-.02*T14(12)-.06*C(4)-.08*(lab<0&&data.hero===3))/Math.min(2,1+(l-1)*.12)
  }
 }
 
@@ -1661,7 +1663,7 @@ function tick(dt){
  let biome=currentBiome();if(local!==biome){local=biome;if(lab!==32)next=tm}
  if(lab>=0&&lab!==32&&tm>=next){next=tm+1.6;if(en.length<6)spawn(en.length%3===0?8+biome:1)}else if(lab<0){stage11(biome);zone18()}
  let targets=en.filter(a=>!(a.friend>tm)&&dist(a,p)<470&&clear(p,a)).sort((a,b)=>dist(p,a)-dist(p,b))
- switch13();helpers(dt,targets);combat(dt,targets)
+ switch13();if(lab<0)step19(dt,targets);helpers(dt,targets);combat(dt,targets)
  for(let a of en){
  if(a.h<=0||a.friend>tm)continue
  a.run=false;a.strike=(a.strike||0)-dt
@@ -1711,9 +1713,9 @@ function tick(dt){
  if(h.kind===6)h.r=71*Math.min(1,.22-h.wait*4)*Math.min(1,h.life*2);if(dist(p,h)<h.r&&clear(p,h))damage(h.kind===6?6:18)}
  return h.life>0})
  updateSpells(dt);bul=bul.filter(b=>b.life>0);en=en.filter(a=>a.h>0);fx=fx.filter(a=>(a.left-=dt)>0)
- loot=loot.filter(a=>{let d=dist(a,p);if(d<25){p.xp+=a.v*(buff16(6)?2:1)*(1+.04*T14(20))*(Math.random()<.07*T14(21)?2:1);if(a.heal){heal14(24);effect(p,cyan,33,.6,'+24')}return false}
+ loot=loot.filter(a=>{let d=dist(a,p);if(d<25){p.xp+=a.v*mult19(5)*(ev19(3)?2:1)*(buff16(6)?2:1)*(1+.04*T14(20))*(Math.random()<.07*T14(21)?2:1);if(a.heal){heal14(24);effect(p,cyan,33,.6,'+24')}return false}
  if(a.pull||d<Math.max(p.mag,wave17()===1?490:wave17()===2?415:0)&&clear(a,p)){a.x+=(p.x-a.x)/d*dt*365;a.y+=(p.y-a.y)/d*dt*365}return true})
- if(lab===32&&!en.some(v=>v.t===4)){arena16();return}if(lab>=0){p.h=Math.max(40,p.h);p.xp=0;loot=[];return}boss=en.find(a=>a.t===4)||null;if(p.h<=0)end(false);else if(run.prizes.length)reward16();else if(run.final&&!boss)win11();else if(p.xp>=p.need)level()
+ if(lab===32&&!en.some(v=>v.t===4)){arena16();return}if(lab>=0){p.h=Math.max(40,p.h);p.xp=0;loot=[];return}boss=en.find(a=>a.t===4)||null;if(p.h<=0)end(false);else if(run.prizes.length)reward16();else if(run.final&&!boss)win11();else if(p.xp>=p.need)level();else if(mode==="play"){let o=run.r.objects.find(o=>o.k!==9&&!o.safe&&dist(p,o)<46&&clear(p,o));if(o)open19(o)}
 }
 function blade(i){let u=tm*4+i*T/p.blades;return{x:p.x+94*Math.cos(u),y:p.y+94*Math.sin(u),u}}
 function circle(x,y,r,col,line=0){g.beginPath();g.arc(x,y,r,0,T);g.fillStyle=g.strokeStyle=col;if(line){g.lineWidth=line;g.stroke()}else g.fill()}
@@ -1959,7 +1961,7 @@ function draw(){
  if(a.label||a.r===168||a.r===108||a.r===52)sparks(a.x,a.y,a.color,1-k,a.r+23)
  if(a.r===52)for(let j=0;j<6;j++){let x=a.x+Math.sin(j*4)*39,y=a.y-90*(1-k)+j*5;box(x-5,y,10,3,a.color);box(x-1,y-4,3,11,a.color)}
  g.globalAlpha=k;if(a.to){gleam(a.to.x,a.to.y,45,a.color,.57);sparks(a.to.x,a.to.y,a.color,1-k,47);frameFX(1,[114,12,39,119],a.to.x,a.to.y-52,55,120);g.beginPath();g.moveTo(a.x,a.y);for(let n=1;n<9;n++)g.lineTo(a.x+(a.to.x-a.x)*n/9+9*Math.sin(n*9+tm*42),a.y+(a.to.y-a.y)*n/9+9*Math.cos(n*4+tm*42));g.lineTo(a.to.x,a.to.y);g.strokeStyle=a.color;g.lineWidth=4;g.stroke()}if(!a.label)circle(a.x,a.y,a.r*(1-k),a.color,4*k);if(a.label)txt(a.label,a.x,a.y-40-29*(1-k),a.color,20);g.globalAlpha=1}
- wind();g.restore()
+ if(lab<0)draw19();wind();g.restore()
  let w=Math.min(W-76,380);g.fillStyle='#080d20e8';g.beginPath();g.roundRect?g.roundRect(10,10,w,66,12):g.rect(10,10,w,66);g.fill()
  txt('УР. '+p.l,23,31,cyan,13,'left');txt('✦ '+kills,24+w*.27,31,gold,13,'left');txt(lab>=0&&lab!==32?'ПОЛИГОН':boss?boss.bname?.toUpperCase()||'БОСС':'Волна '+wave17()+' · '+Math.max(0,Math.ceil(run.until-tm))+' с',w-4,31,'white',12,'right')
  box(23,40,w-26,10,'#38334a');box(23,40,(w-26)*Math.max(0,p.h/p.max),10,pink);box(23,58,w-26,5,'#38334a');box(23,58,(w-26)*Math.min(1,p.xp/p.need),5,cyan)
@@ -1968,7 +1970,7 @@ function draw(){
  for(let id in run.gifts)if(buff16(id)){let y=129+line16++*22;box(10,y,149,21,'#071428e8');txt(gifts16[id][0]+' · '+Math.ceil(run.gifts[id]-tm)+' с',18,y+15,gold,12,'left')}
  let target=boss||en.slice().sort((a,b)=>dist(a,p)-dist(b,p))[0]
  if(target){let x=(target.x-camX)*z,y=(target.y-camY)*z;if(x<0||x>W||y<0||y>H){g.save();g.translate(clamp(x,22,W-22),clamp(y,103,H-25));g.rotate(angle(p,target));txt('➤',0,7,boss?gold:pink,25);g.restore()}}
- hud();if(lab<0){box(W-137,95,127,24,'#091327de');txt(wave17()+' · '+(boss?(boss.mega?'Мегабосс':'Мини-босс'):title17(wave17())),W-74,112,gold,12);if(tm-run.started<2.6){box(W/2-113,130,226,31,'#070d20dc');txt('ЭТАЖ '+(floor18()+1)+' · '+floors18[floor18()].toUpperCase(),W/2,151,gold,15)}}if(stick){let {x,y,a,b}=stick,n=Math.max(1,Math.hypot(a,b)/42);circle(x,y,48,'#ffffff50',2);circle(x+a/n,y+b/n,18,'#ffffffaa')}
+ hud();if(lab<0){overlay19();box(W-137,95,127,24,'#091327de');txt(wave17()+' · '+(boss?(boss.mega?'Мегабосс':'Мини-босс'):title17(wave17())),W-74,112,gold,12);if(tm-run.started<2.6){box(W/2-113,130,226,31,'#070d20dc');txt('ЭТАЖ '+(floor18()+1)+' · '+floors18[floor18()].toUpperCase(),W/2,151,gold,15)}}if(stick){let {x,y,a,b}=stick,n=Math.max(1,Math.hypot(a,b)/42);circle(x,y,48,'#ffffff50',2);circle(x+a/n,y+b/n,18,'#ffffffaa')}
 }
 let last=0
 function frame(t){let dt=Math.min(.05,(t-last)/1000);last=t;if(mode==='play'){while(dt>0&&mode==='play'){tick(Math.min(dt,.016));dt-=.016}draw()}requestAnimationFrame(frame)}
@@ -2002,6 +2004,163 @@ function light14(e,k){
  }
  g.globalCompositeOperation='screen';g.globalAlpha=.72*(1-k*k)
  g.drawImage(impact14,Math.min(7,Math.floor(k*8))*256,0,256,256,-r,-r,r*2,r*2)
+}
+
+const pick19=a=>a[Math.floor(Math.random()*a.length)],book=data.archive19??={seen:{},master:{},slots:[],start:-1},seen19=book.seen
+const risks19=[1,1.25,1.5,2,3,5],tiers19=['Штатный','Наплыв','Элиты','Охотники','Мутанты','Протокол Омега']
+const pairs19=[[27,6,23,'Грозовая стая'],[2,17,29,'Огненный торнадо'],[11,14,31,'Орбитальная станция'],[4,6,26,'Электрический купол'],[22,15,31,'Коллапс звезды'],[1,12,20,'Танец лепестков'],[16,29,15,'Химический взрыв'],[26,5,18,'Кровавые цепи'],[25,4,19,'Возрождение'],[21,14,22,'Магнитный мясник'],[0,8,30,'Стальной дождь'],[3,9,28,'Ударная волна'],[10,7,25,'Крылья солнца'],[13,24,30,'Ледяной град'],[20,23,12,'Роза ветров'],[19,31,15,'Сверхновая'],[18,28,26,'Электрошок'],[30,16,16,'Ядовитый ливень'],[11,0,14,'Спутник'],[27,13,24,'Ледяной след']]
+const stat19=['урон','темп атак','бег','радиус','лечение','опыт','магнит','здоровье','крит, п.п.','добыча ₡']
+const mut19=['Кровавый контракт','Перегрев','Стеклянное сердце','Бешенство','Гравитация','Некроз','Сбой времени','Второй пульс','Синтез','Контрабанда','Разряд','Адреналин','Погоня','Пульсар','Сыворотка','Память','Орбита','Титан','Точность','Жадность','Гнев','Форсаж','Тень','Горизонт','Регенератор'].map((n,i)=>[n,i%10,(i+7+Math.floor(i/10))%10,i===0?80:[40,35,25,40,70,50,100,35,18,40][i%10],i===0?40:[20,15,10,15,35,20,40,15,6,20][(i+7+Math.floor(i/10))%10]])
+const desc19=([n,a,b,x,y])=>'+'+x+'% '+stat19[a]+'  /  −'+y+'% '+stat19[b]
+const chest19=['Тайник','Военный','Заражённый','Легендарный','Демонический','Неизвестный','Казино системы']
+const colors19=['#73ffc3','#59cdff','#cb8aff','#ffd066','#ff497e','#cad3ff','#ff97e0']
+const events19=['Сброс груза','Взлом сети','Контракт','Кровавая луна','Чёрный рынок','Разлом','Сбой системы','Беглец','Золотой час','Карантин','Гроза','Ремонт']
+const enote19=['Забери груз за 30 с · +40 ₡','Стой у узла 12 с · +60 ₡','Убей отмеченную цель · +45 ₡','Двойные волны и опыт · 25 с','Купи усиление за 12 ₡','Выдержи засаду 20 с · +50 ₡','Первое оружие VIII · 24 с','Догони отмеченную цель · +55 ₡','+2 ₡ за убийство · 20 с','Убей 12 врагов · +35 ₡','Авторазряды · 24 с','Лечение 2 HP/с · 20 с']
+const gene19=['Девять хвостов','Ледяное копьё','Суд','Извержение','Споры','Ураган','Гарпун','Корона','Клинки','Пила','Гравитация','Спектр','Стужа','Крылья','Разряд','След стаи','Рёв','Напалм','Обстрел','Зенит']
+const implants19=Array.from({length:24},(_,i)=>i<10?stat19[i]+' +'+(i===8?4:10)+'%':'Авто · '+mods[i+2][0])
+function fresh19(){
+ run.r={index:0,scan:0,curses:[],s:Array(10).fill(0),mods:[],procs:[],objects:[],tier:0,coins:0,spent:0,next:8,eventAt:62,hit:0,opened:0,spins:0,combos:0,genes:0,log:[],cd:{},wave:0}
+}
+function statAdd19(k,v){let a=run.r.s;a[k]+=v;if(k===7){let h=p.max;p.max=Math.round(run.r.base*mult19(7));p.h=clamp(p.h+p.max-h,1,p.max)}}
+function mult19(k){return lab>=0?1:clamp(1+run.r.s[k]/100,.35,4)}
+function learn19(key,name){if(!seen19[key]){seen19[key]=1;run.r.log.unshift(name);save11()}}
+function proc19(name,i,sec,l=1){run.r.procs.push({name,i,sec,l,next:tm+.3})}
+function begin19(){let r=run.r;r.base=p.max
+ if(book.start>=0&&book.master[book.start]>=100){p.sk={[book.start]:1};run.first=book.start}
+ for(let i of book.slots)i<10?statAdd19(i,i===8?4:10):proc19(implants19[i],i+2,9)
+}
+function mutate19(i){let [n,a,b,x,y]=mut19[i];run.r.mods.push(i);statAdd19(a,x);statAdd19(b,-y);learn19('m'+i,n)}
+function genes19(id){
+ let q=id%10;mode='gene'
+ panel('Геном · '+lords16[id],'<p>Один ген до конца забега. Срабатывает автоматически.</p>',[0,1,2].map(j=>{
+ let k=q*3+j,i=12+(q+j*7)%20,n=gene19[i-12]+' '+['α','β','γ'][j],s=[6,8,10][j]
+ return [symbol(i)+n,()=>{learn19('g'+k,n);run.r.genes++;proc19(n,i,s,j+1);if(run.prizes.length)reward16();else if(run.final&&!boss)win11();else play()},mods[i][0]+' '+(j+1)+' ур. каждые '+s+' с']}))
+}
+const goals19=['Убийства','Волна','Уровень','Боссы','Тайники','Мутации','Связки','Угроза','Элита','Казино'],limits19=[[10,100,500,1000],[2,5,10,20],[3,6,10,15],[1,2,3,4],[1,3,6,10],[1,2,3,5],[1,2,3,4],[2,3,5,6],[1,3,5,10],[1,3,6,9]]
+function check19(){let r=run.r;[kills,wave17(),p.l,run.bosses,r.opened,r.mods.length,r.combos,r.tier+1,run.elite,r.spins].forEach((v,i)=>limits19[i].forEach((x,j)=>{let k=i*4+j;if(v>=x&&!seen19['a'+k]){data.credits+=15;learn19('a'+k,goals19[i]+' '+x+' · +15 ₡')}}))}
+const count19=c=>Object.keys(seen19).filter(k=>k.startsWith(c)).length
+function archive19(tab=0){
+ mode='archive';menu.scrollTop=0
+ let lines=[],opts=[],a=count19('a')
+ if(!tab)opts=['Импланты · '+book.slots.length+'/2','Мастерство · оружие','Связки · '+count19('p')+'/20','Мутации · '+count19('m')+'/25','Гены · '+count19('g')+'/30','Достижения · '+a+'/40','События · '+count19('e')+'/12'].map((n,i)=>[n,()=>archive19(i+1)])
+ if(tab===1)implants19.forEach((n,i)=>{let on=book.slots.includes(i),need=Math.floor(i/2)*2;if(a<need)lines.push(n+' · нужно '+need+' достижений');else opts.push([(on?'◆ ':'◇ ')+n,()=>{if(on)book.slots=book.slots.filter(v=>v!==i);else{if(book.slots.length===2)book.slots.shift();book.slots.push(i)}save11();archive19(tab)}])})
+ if(tab===2){opts.push(['Стандарт оператора',()=>{book.start=-1;save11();archive19(2)}]);mods.forEach(([n],i)=>{let v=book.master[i]||0;if(v>=100)opts.push([symbol(i)+(book.start===i?'◆ ':'')+n,()=>{book.start=i;save11();archive19(2)},v+' убийств']);else lines.push(n+' · '+v+'/100')})}
+ let row=(k,n)=>lines.push((seen19[k]?'◆ ':'◇ ')+n)
+ if(tab===3)pairs19.forEach(([a,b,i,n],k)=>row('p'+k,n+' · '+mods[a][0]+' + '+mods[b][0]+' → '+mods[i][0]))
+ if(tab===4)mut19.forEach((m,k)=>row('m'+k,m[0]+' · '+desc19(m)))
+ if(tab===5)for(let k=0;k<30;k++){let q=Math.floor(k/3),j=k%3;row('g'+k,lords16[q]+(q?'':' / Матриарх')+' · '+gene19[(q+j*7)%20]+' '+['α','β','γ'][j])}
+ if(tab===6)limits19.forEach((l,i)=>l.forEach((v,j)=>row('a'+(4*i+j),goals19[i]+' · '+v)))
+ if(tab===7)events19.forEach((n,i)=>row('e'+i,n+' · '+enote19[i]))
+ let tips=['Открытия сохраняются между забегами.','Два слота. Третий выбор заменит первый. Автоатаки каждые 9 с.','100 убийств оружием открывают его на старте. За каждые 100 ещё +2% урона до +10%.','Собери оба навыка для дополнительной атаки.','Цена действует до конца забега.','Побеждай боссов и выбирай гены.','За каждую цель в одном забеге +15 ₡.','Каждые 60–90 секунд.']
+ panel('Архив', '<p>'+tips[tab]+'</p>'+(lines.length?'<section style="max-height:42vh;overflow:auto">'+lines.map(n=>'<div class="row19">'+n+'</div>').join('')+'</section>':''),[['← Назад',()=>tab?archive19():startPanel()],...opts])
+}
+const cash19=()=>Math.floor(kills*.2+tm*.32+run.bosses*38+run.elite*10+run.bonus+run.r.coins)-run.r.spent
+function place19(k,life=50){
+ let u=Math.random()*T
+ for(let j=0;j<90;j++){let d=205-j*1.52,x=p.x+d*Math.cos(u),y=p.y+d*Math.sin(u);u+=2.4
+ if(free(x,y,24)&&clear(p,{x,y},18)&&run.r.objects.every(o=>dist(o,{x,y})>65)){
+ let o={x,y,k,end:tm+life,left:3};run.r.objects.push(o);return o}}
+}
+function boost19(){let i=pick19(ids().filter(i=>p.sk[i]<8));if(i==null){run.r.coins+=25;return '+25 ₡'}p.sk[i]++;p.timer[i]=0;return mods[i][0]+' ↑ '+p.sk[i]}
+function gift19(i,t=30){run.gifts[i]=Math.max(tm,run.gifts[i]||0)+t;return gifts16[i].join(' · ')+' · '+t+' с'}
+function elite19(){let a=spawn14(currentBiome(),6);if(a){a.elite=true;a.max=a.h*=2;return a}}
+function roll19(u=Math.random()*100){
+ let r=run.r
+ if(u<30)return gift19(pick19([0,1,2,3,4,5,6,7,8,9]))
+ if(u<50){let v=pick19([18,25,40,55]);r.coins+=v;return '+'+v+' ₡'}
+ if(u<65)return boost19()
+ if(u<75){let i=pick19([0,4,8,11,16]);mutate19(i);return mut19[i][0]+' · '+desc19(mut19[i])}
+ if(u<85){let a=elite19();if(a){a.cash=35;return 'Охота · элита с 35 ₡'}return gift19(3)}
+ if(u<93){let k=pick19([0,1,2,3]);statAdd19(k,-20);r.curses.push({k,end:tm+18});return 'Сбой · −20% '+stat19[k]+' на 18 с'}
+ if(u<98){let i=pick19([15,17,25,31]);proc19('Реликт',i,6,3);return 'Реликт · '+mods[i][0]+' III каждые 6 с'}
+ let i=pick19(ids().filter(i=>evo[i]&&!evolved(i)));if(i==null){r.coins+=100;return 'Джекпот +100 ₡'}run.evos[i]=true;return 'Джекпот · '+evo[i][1]
+}
+function casino19(o,msg=''){
+ let r=run.r;mode='casino'
+ let opts=[['Забрать и уйти',play]]
+ if(o.left&&cash19()>=8)opts.unshift(['Запуск · 8 ₡',()=>{spend19(8);r.spins++;o.left--;cue12('ice',.5,1.3,.3);casino19(o,roll19())}])
+ panel('Казино системы','<div class="reels19 '+(msg?'spin19':'')+'">'+[0,1,2].map(j=>'<b>'+['◈','✦','ϟ','⬡','₡'][msg?Math.floor(Math.random()*5):j]+'</b>').join('')+'</div><p class="result19">'+(msg||'Ставка только из дохода забега')+'</p><small>'+cash19()+' ₡　/　осталось '+o.left+' из 3</small><p>30% усиление · 20% кредиты · 15% оружие · 10% мутация · 10% элита · 8% проклятие · 5% реликт · 2% эволюция или 100 ₡</p>',opts)
+}
+function open19(o){
+ let r=run.r,k=o.k,i=o.m??=Math.floor(Math.random()*25),j=o.j??=12+Math.floor(Math.random()*20),col=colors19[k]||gold
+ mode='cache'
+ let note=['+15 ₡, лечение 20 HP и 5 опыта','Улучшение оружия. Появятся 4 охранника.',mut19[i][0]+' · '+desc19(mut19[i]),'Призови мини-босса. Победа даст реликт «'+mods[j][0]+'» и ген.','Автоатака «'+mods[j][0]+'» III каждые 5 с за −20% максимума HP.','Случайный результат казино. Возможны проклятие или элита.','До 3 запусков по 8 ₡. Возможны проклятия и элита.','+40 ₡','12 ₡ за '+gifts16[0][1]+' на 30 с'][k]
+ let opts=[['Отойти',()=>{o.safe=true;play()}]]
+ if(!(k===3&&boss||k===8&&cash19()<12))opts.unshift([k===6?'К автомату':'Принять',()=>{
+ let msg='Получено'
+ if(k===3){let a=leader17(wave17(),Math.floor(Math.random()*10),false);if(!a){o.safe=true;play();return}a.final=false;a.relic=j}
+ r.objects=r.objects.filter(a=>a!==o)
+ if(k===6)return casino19(o)
+ if(k<6)r.opened++
+ if(k===0){r.coins+=15;heal14(20);p.xp+=5}
+ if(k===1){msg=boost19();for(let t=0;t<4;t++)spawn14(currentBiome(),0)}
+ if(k===2)mutate19(i)
+ if(k===4){statAdd19(7,-20);proc19('Пакт',j,5,3)}
+ if(k===5)msg=roll19()
+ if(k===7)r.coins+=40
+ if(k===8){spend19(12);msg=gift19(0)}
+ if(k>6)r.event=null
+ cue12('ice',.55,1.2,.3);effect(p,col,80,.65,'◆');panel(k===5?'Сбой контейнера':'Получено','<p>'+ (msg==='Получено'?note:msg)+'</p>',[['Продолжить',play]])
+ }])
+ panel(chest19[k]||events19[k===7?0:4],'<div class="seal19" style="color:'+col+'">◈</div><p>'+note+'</p><small>'+cash19()+' ₡ '+(k===3&&boss?' · Сначала победи босса':'')+'</small>',opts)
+}
+function event19(i){
+ let r=run.r,e=r.event={i,end:tm+[30,32,30,25,30,20,24,30,20,30,24,20][i],kills,hold:0}
+ learn19('e'+i,events19[i]);effect(p,gold,100,1.3,events19[i])
+ if([0,1,4].includes(i))e.obj=place19(i===0?7:i===1?9:8,e.end-tm)
+ if(i===2||i===7){e.obj=elite19();if(e.obj){e.obj.cash=i===2?45:55;e.obj.flee=i===7}}
+ if(i===5)for(let k=0;k<8;k++)spawn14(currentBiome(),pick19(run.pool))
+ if([0,1,2,4,7].includes(i)&&!e.obj)r.event=null
+}
+const ev19=i=>lab<0&&run.r.event?.i===i
+function step19(dt,targets){
+ let r=run.r
+ if(r.wave!==wave17()){r.wave=wave17();check19();if(r.tier>=3&&r.wave%5===3&&!boss){let a=leader17(r.wave,local,false);if(a)a.final=false}}
+ if(tm>=r.next){let k=[0,6,2,1,6,3,4,5][r.index++%8];if(r.index>8)k=Math.floor(Math.random()*7);place19(k);r.next=tm+24}
+ if(tm>=r.eventAt&&!boss&&(wave17()%4!==0||run.until-tm>33||wave17()>16)){event19(Math.floor(Math.random()*12));r.eventAt=tm+60+Math.random()*30}
+ let e=r.event
+ if(e){
+ if(e.i===1&&dist(e.obj,p)<64)e.hold+=dt
+ if(e.i===11)heal14(2*dt)
+ if(e.i===7&&e.obj.h>0){let a=e.obj,u=angle(p,a);a.stun=.1;move(a,Math.cos(u)*dt*84,Math.sin(u)*dt*84)}
+ let v=e.hold>=12?60:e.i===9&&kills-e.kills>=12?35:e.i===5&&tm>=e.end?50:0
+ if(v||tm>=e.end||e.obj?.h<=0){if(v){r.coins+=v;effect(p,gold,70,1,'+'+v+' ₡')}if(e.obj?.cash)e.obj.cash=0;r.objects=r.objects.filter(a=>a!==e.obj);r.event=null}
+ }
+ r.objects=r.objects.filter(a=>a.end>tm)
+ for(let o of r.objects)if(dist(p,o)>72)o.safe=false
+ for(let c of r.curses)if(tm>=c.end&&!c.done){c.done=true;statAdd19(c.k,20)}
+ if(tm<r.scan)return;r.scan=tm+.12
+ for(let [k,[a,b,i,n]] of pairs19.entries())if(p.sk[a]&&p.sk[b]&&!r.cd[k]){r.cd[k]=1;r.combos++;learn19('p'+k,n);proc19(n,i,4,2);effect(p,gold,80,1,n)}
+ let t=targets[0];if(!t)return
+ if(ev19(10)&&tm>(r.zap||0)){cast(23,p,t,2);r.zap=tm+2}
+ for(let f of r.procs)if(tm>=f.next){if([18,19,26,28,29].includes(f.i)&&dist(p,t)>155)continue
+ f.next=tm+f.sec;cast(f.i,p,t,f.l);effect(p,mods[f.i][3],50,.55,f.name);break}
+}
+function spend19(v){let r=run.r;r.bank=bank19()-v;r.spent+=v;r.baseCash=cash19()}
+function bank19(){let r=run.r;return (r.bank||0)+(cash19()-(r.baseCash||0))*risks19[r.tier]}
+function threat19(){
+ let r=run.r,k=r.tier;mode='threat'
+ panel('Угроза '+(k+1),'<p>'+tiers19[k]+' · ×'+risks19[k]+' к будущим кредитам. Повышение необратимо. На каждой ступени растут частота появления, здоровье и урон новых врагов.</p><p>III · усиленные элиты<br>IV · дополнительные боссы<br>V · ускоренные мутанты<br>VI · двойной натиск</p>',[...(k<5?[[tiers19[k+1]+' · ×'+risks19[k+1],()=>{r.bank=bank19();r.baseCash=cash19();r.tier++;play()}]]:[]),['Назад',()=>{play();toggle()}]])
+}
+function info19(){let r=run.r;return '<details><summary>Сборка · '+cash19()+' ₡ · угроза '+(r.tier+1)+'</summary>'+[...r.mods.map(i=>mut19[i][0]),...r.procs.map(f=>f.name+' · '+mods[f.i][0]),...r.s.map((v,i)=>v?stat19[i]+' '+v+'%':'').filter(Boolean)].map(n=>'<div class="row19">'+n+'</div>').join('')+'</details>'}
+function draw19(){
+ let r=run.r,e=r.event
+ for(let o of r.objects){
+ let {x,y,k}=o,col=colors19[k]||gold
+ g.save();g.translate(x,y);gleam(0,-8,64,col,.38+.1*Math.sin(tm*5))
+ circle(0,0,k===9?64:30,col,1.3)
+ g.translate(0,-8+3*Math.sin(tm*3));box(-22,-19,44,31,'#070d22');box(-20,-17,40,8,col);box(-18,-6,36,15,'#2d405b');box(-18,6,36,2,col)
+ if(k===6){box(-18,-36,36,21,'#200e30');txt('7 7 7',0,-21,col,13)}else{box(-6,-11,12,15,'#111627');txt('◆',0,0,col,10)}
+ let label=chest19[k]||['Груз','Рынок','Узел'][k-7];box(-61,-58,122,18,'#060c1eed');txt(label,0,-45,col,12);g.restore()
+ }
+ if(e?.obj?.h>0){circle(e.obj.x,e.obj.y,34,gold,2);txt('▼',e.obj.x,e.obj.y-54,gold,18)}
+ if(r.genes)for(let j=0;j<Math.min(5,r.genes);j++)gleam(p.x+32*Math.cos(tm*2+j*2),p.y-24+20*Math.sin(tm*2+j*2),9,'#c183ff',.9)
+}
+function overlay19(){
+ let r=run.r,e=r.event,o=e?.obj||r.objects.at(-1),y=H-82
+ if(e){box(W/2-155,y-41,310,38,'#080e20eb');txt(events19[e.i]+' · '+Math.ceil(e.end-tm)+' с',W/2,y-26,gold,12);txt(enote19[e.i]+(e.i===1?' · '+Math.floor(e.hold)+'/12':e.i===9?' · '+(kills-e.kills)+'/12':''),W/2,y-10,cyan,11)}
+ if(o&&dist(p,o)>110){let u=angle(p,o);g.save();g.translate(clamp((o.x-camX)*z,21,W-21),clamp((o.y-camY)*z,160,H-150));if(dist(p,o)>W/z*.45){g.rotate(u);txt('➤',0,6,gold,20)}g.restore()}
+ box(W/2-104,y-5,208,20,'#080e20d9');txt('₡ '+cash19()+'    /    УГРОЗА ×'+risks19[r.tier]+'    /    ◆ '+r.combos,W/2,y+9,cyan,11)
 }
 
 function ready(img){return new Promise((ok,fail)=>{img.onload=ok;img.onerror=fail;if(img.complete)img.naturalWidth?ok():fail()})}
